@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 244" width="860" height="244" fill="none">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1121"/>
+      <stop offset="100%" stop-color="#050812"/>
+    </linearGradient>
+    <linearGradient id="glassTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.01"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0.4">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="barSwift" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff6b35"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="barGlass" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barWeb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <linearGradient id="barSys" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <linearGradient id="waveCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#00f0ff" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="wavePink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#f43f5e" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0.2"/>
+    </linearGradient>
+    <filter id="bGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="c1"><rect x="2" y="2" width="272" height="240" rx="18"/></clipPath>
+    <clipPath id="c2"><rect x="290" y="2" width="280" height="240" rx="18"/></clipPath>
+    <clipPath id="c3"><rect x="586" y="2" width="272" height="240" rx="18"/></clipPath>
+  </defs>
+
+  <style>
+    .monoSpin { transform-origin: 46px 52px; animation: rot 12s linear infinite; }
+    .waveFlow1 { stroke-dasharray: 90 220; animation: wf 3.2s linear infinite; }
+    .waveFlow2 { stroke-dasharray: 75 235; animation: wf 4.4s linear infinite reverse; }
+    .barPulse { animation: bp 2.6s ease-in-out infinite alternate; }
+    @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes wf { from { stroke-dashoffset: 310; } to { stroke-dashoffset: 0; } }
+    @keyframes bp { 0% { opacity: 0.82; } 100% { opacity: 1; } }
+  </style>
+
+  <!-- CARD 1 -->
+  <g clip-path="url(#c1)">
+    <rect x="2" y="2" width="272" height="240" rx="18" fill="url(#cardBg)"/>
+    <rect x="2" y="2" width="272" height="240" rx="18" fill="url(#glassTop)"/>
+    <circle cx="240" cy="24" r="95" fill="#00f0ff" opacity="0.06"/>
+    <rect x="-120" y="2" width="140" height="240" fill="url(#sheen)">
+      <animate attributeName="x" values="-140;360;360" keyTimes="0;0.32;1" dur="7.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="2" y="2" width="272" height="240" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.2"/>
+
+  <g class="monoSpin">
+    <circle cx="46" cy="52" r="20" stroke="#00f0ff" stroke-opacity="0.5" stroke-width="1.3" stroke-dasharray="16 10"/>
+  </g>
+  <circle cx="46" cy="52" r="15" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="46" y="56" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#7df9ff">HH</text>
+
+  <text x="78" y="45" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#00f0ff">01 // IDENTITY</text>
+  <text x="78" y="64" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Phan Huy Hùng</text>
+
+  <line x1="22" y1="86" x2="254" y2="86" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+
+  <text x="24" y="112" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#64748b">LOCATION</text>
+  <text x="252" y="112" text-anchor="end" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e8f0">Vietnam (UTC+7)</text>
+
+  <text x="24" y="140" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#64748b">FOCUS</text>
+  <text x="252" y="140" text-anchor="end" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#7df9ff">iOS SwiftUI &amp; Web</text>
+
+  <text x="24" y="168" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#64748b">SIGNATURE</text>
+  <text x="252" y="168" text-anchor="end" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#c4b5fd">Liquid Glass UI</text>
+
+  <text x="24" y="196" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" fill="#64748b">PHILOSOPHY</text>
+  <text x="252" y="196" text-anchor="end" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#fda4af">Zero Boring Code</text>
+
+  <rect x="24" y="216" width="228" height="3" rx="1.5" fill="#1e293b"/>
+  <rect x="24" y="216" width="90" height="3" rx="1.5" fill="url(#barGlass)">
+    <animate attributeName="x" values="24;162;24" dur="5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- CARD 2 -->
+  <g clip-path="url(#c2)">
+    <rect x="290" y="2" width="280" height="240" rx="18" fill="url(#cardBg)"/>
+    <rect x="290" y="2" width="280" height="240" rx="18" fill="url(#glassTop)"/>
+    <circle cx="535" cy="220" r="105" fill="#8b5cf6" opacity="0.08"/>
+    <rect x="150" y="2" width="140" height="240" fill="url(#sheen)">
+      <animate attributeName="x" values="150;660;660" keyTimes="0;0.32;1" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="290" y="2" width="280" height="240" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.2"/>
+
+  <text x="312" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#a78bfa">02 // CORE CRAFT</text>
+  <text x="312" y="54" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Skill Telemetry</text>
+
+  <text x="312" y="84" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Swift &amp; SwiftUI (iOS)</text>
+  <text x="548" y="84" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#fbbf24">94%</text>
+  <rect x="312" y="92" width="236" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="312" y="92" width="222" height="7" rx="3.5" fill="url(#barSwift)" class="barPulse"/>
+
+  <text x="312" y="124" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">Liquid Glass &amp; Motion UI</text>
+  <text x="548" y="124" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#7df9ff">96%</text>
+  <rect x="312" y="132" width="236" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="312" y="132" width="227" height="7" rx="3.5" fill="url(#barGlass)" class="barPulse"/>
+
+  <text x="312" y="164" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">JavaScript, HTML &amp; PHP</text>
+  <text x="548" y="164" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#fda4af">88%</text>
+  <rect x="312" y="172" width="236" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="312" y="172" width="208" height="7" rx="3.5" fill="url(#barWeb)" class="barPulse"/>
+
+  <text x="312" y="204" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#e2e8f0">VPS, Tooling &amp; Systems</text>
+  <text x="548" y="204" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#34d399">84%</text>
+  <rect x="312" y="212" width="236" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="312" y="212" width="198" height="7" rx="3.5" fill="url(#barSys)" class="barPulse"/>
+
+  <!-- CARD 3 -->
+  <g clip-path="url(#c3)">
+    <rect x="586" y="2" width="272" height="240" rx="18" fill="url(#cardBg)"/>
+    <rect x="586" y="2" width="272" height="240" rx="18" fill="url(#glassTop)"/>
+    <circle cx="620" cy="40" r="100" fill="#f43f5e" opacity="0.07"/>
+    <rect x="440" y="2" width="140" height="240" fill="url(#sheen)">
+      <animate attributeName="x" values="440;950;950" keyTimes="0;0.32;1" dur="7.5s" begin="2.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <rect x="586" y="2" width="272" height="240" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.2"/>
+
+  <text x="608" y="34" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.4" fill="#fb7185">03 // LIVE SIGNAL</text>
+  <text x="608" y="54" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Studio Pulse</text>
+
+  <rect x="608" y="68" width="228" height="68" rx="12" fill="#040711" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="608" y1="102" x2="836" y2="102" stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="3 4"/>
+  <path d="M614 102 Q634 74 654 102 T694 102 T734 102 T774 102 T814 102 L830 102" stroke="#00f0ff" stroke-opacity="0.18" stroke-width="1.5" fill="none"/>
+  <path d="M614 102 Q640 126 666 102 T718 102 T770 102 T822 102" stroke="#f43f5e" stroke-opacity="0.18" stroke-width="1.5" fill="none"/>
+  <path d="M614 102 Q634 74 654 102 T694 102 T734 102 T774 102 T814 102 L830 102" stroke="url(#waveCyan)" stroke-width="2.4" stroke-linecap="round" fill="none" class="waveFlow1" filter="url(#bGlow)"/>
+  <path d="M614 102 Q640 126 666 102 T718 102 T770 102 T822 102" stroke="url(#wavePink)" stroke-width="2" stroke-linecap="round" fill="none" class="waveFlow2" filter="url(#bGlow)"/>
+
+  <rect x="608" y="148" width="108" height="44" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <text x="662" y="168" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#7df9ff">11+</text>
+  <text x="662" y="183" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#94a3b8">PUBLIC REPOS</text>
+
+  <rect x="728" y="148" width="108" height="44" rx="10" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.09" stroke-width="1"/>
+  <text x="782" y="168" text-anchor="middle" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="800" fill="#c4b5fd">iOS+WEB</text>
+  <text x="782" y="183" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="8.5" letter-spacing="0.8" fill="#94a3b8">HYBRID STACK</text>
+
+  <rect x="608" y="204" width="228" height="24" rx="12" fill="#10b981" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.32" stroke-width="1"/>
+  <circle cx="626" cy="216" r="3.5" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.35;1" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="638" y="220" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1" fill="#a7f3d0">SHIPPING NEW IDEAS DAILY</text>
+</svg>

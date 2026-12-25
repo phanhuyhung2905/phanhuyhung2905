@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 204" width="860" height="204" fill="none">
+  <defs>
+    <linearGradient id="tcBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#060914"/>
+      <stop offset="50%" stop-color="#0b1022"/>
+      <stop offset="100%" stop-color="#05070f"/>
+    </linearGradient>
+    <linearGradient id="busLine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f43f5e"/>
+    </linearGradient>
+    <filter id="tcGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="tcClip"><rect x="2" y="2" width="856" height="200" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .busPulse { stroke-dasharray: 80 780; animation: bpRun 4.2s linear infinite; }
+    .busPulse2 { stroke-dasharray: 65 795; animation: bpRun 4.2s linear infinite reverse; }
+    @keyframes bpRun { from { stroke-dashoffset: 860; } to { stroke-dashoffset: 0; } }
+  </style>
+
+  <g clip-path="url(#tcClip)">
+    <rect x="2" y="2" width="856" height="200" rx="18" fill="url(#tcBg)"/>
+    <line x1="20" y1="102" x2="840" y2="102" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.5"/>
+    <line x1="20" y1="102" x2="840" y2="102" stroke="url(#busLine)" stroke-width="2.4" stroke-linecap="round" class="busPulse" filter="url(#tcGlow)"/>
+    <line x1="20" y1="102" x2="840" y2="102" stroke="#00f0ff" stroke-opacity="0.8" stroke-width="1.6" stroke-linecap="round" class="busPulse2"/>
+
+    <line x1="101" y1="84" x2="101" y2="124" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+    <line x1="267" y1="84" x2="267" y2="124" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+    <line x1="433" y1="84" x2="433" y2="124" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+    <line x1="599" y1="84" x2="599" y2="124" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+    <line x1="765" y1="84" x2="765" y2="124" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.2"/>
+
+    <circle cx="101" cy="102" r="3" fill="#ff6b35"/>
+    <circle cx="267" cy="102" r="3" fill="#38bdf8"/>
+    <circle cx="433" cy="102" r="3.5" fill="#00f0ff" filter="url(#tcGlow)"/>
+    <circle cx="599" cy="102" r="3" fill="#2dd4bf"/>
+    <circle cx="765" cy="102" r="3" fill="#f43f5e"/>
+
+  <g>
+    <rect x="28" y="34" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#ff6b35" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="28" y="34" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="46" cy="59" r="4.5" fill="#ff6b35">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.00s" repeatCount="indefinite"/>
+    </circle>
+    <text x="58" y="57" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">Swift</text>
+    <text x="58" y="73" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Native iOS</text>
+  </g>  <g>
+    <rect x="194" y="34" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="194" y="34" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="212" cy="59" r="4.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.28s" repeatCount="indefinite"/>
+    </circle>
+    <text x="224" y="57" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">SwiftUI</text>
+    <text x="224" y="73" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Declarative UI</text>
+  </g>  <g>
+    <rect x="360" y="34" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#00f0ff" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="360" y="34" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="378" cy="59" r="4.5" fill="#00f0ff">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.56s" repeatCount="indefinite"/>
+    </circle>
+    <text x="390" y="57" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">Liquid Glass</text>
+    <text x="390" y="73" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Depth &amp; Motion</text>
+  </g>  <g>
+    <rect x="526" y="34" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#60a5fa" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="526" y="34" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="544" cy="59" r="4.5" fill="#60a5fa">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="0.84s" repeatCount="indefinite"/>
+    </circle>
+    <text x="556" y="57" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">Xcode</text>
+    <text x="556" y="73" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Apple SDK</text>
+  </g>  <g>
+    <rect x="692" y="34" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#34d399" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="692" y="34" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="710" cy="59" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.12s" repeatCount="indefinite"/>
+    </circle>
+    <text x="722" y="57" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">AVFoundation</text>
+    <text x="722" y="73" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Pro Camera</text>
+  </g>  <g>
+    <rect x="28" y="124" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#fbbf24" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="28" y="124" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="46" cy="149" r="4.5" fill="#fbbf24">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.40s" repeatCount="indefinite"/>
+    </circle>
+    <text x="58" y="147" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">JavaScript</text>
+    <text x="58" y="163" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Web Runtime</text>
+  </g>  <g>
+    <rect x="194" y="124" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#f43f5e" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="194" y="124" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="212" cy="149" r="4.5" fill="#f43f5e">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.68s" repeatCount="indefinite"/>
+    </circle>
+    <text x="224" y="147" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">HTML5 / CSS3</text>
+    <text x="224" y="163" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">UI &amp; Canvas</text>
+  </g>  <g>
+    <rect x="360" y="124" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="360" y="124" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="378" cy="149" r="4.5" fill="#a78bfa">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="1.96s" repeatCount="indefinite"/>
+    </circle>
+    <text x="390" y="147" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">PHP</text>
+    <text x="390" y="163" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Web Backend</text>
+  </g>  <g>
+    <rect x="526" y="124" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#2dd4bf" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="526" y="124" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="544" cy="149" r="4.5" fill="#2dd4bf">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="2.24s" repeatCount="indefinite"/>
+    </circle>
+    <text x="556" y="147" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">VPS / Linux</text>
+    <text x="556" y="163" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Cloud &amp; Server</text>
+  </g>  <g>
+    <rect x="692" y="124" width="146" height="50" rx="12" fill="#0b1121" fill-opacity="0.9" stroke="#f97316" stroke-opacity="0.32" stroke-width="1.1"/>
+    <rect x="692" y="124" width="146" height="24" rx="12" fill="#ffffff" fill-opacity="0.03"/>
+    <circle cx="710" cy="149" r="4.5" fill="#f97316">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.4s" begin="2.52s" repeatCount="indefinite"/>
+    </circle>
+    <text x="722" y="147" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="700" fill="#f8fafc">Git &amp; GitHub</text>
+    <text x="722" y="163" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.2" fill="#94a3b8">Version Control</text>
+  </g>
+  </g>
+  <rect x="2" y="2" width="856" height="200" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 44" width="860" height="44" fill="none">
+  <defs>
+    <linearGradient id="lineG" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.9"/>
+      <stop offset="55%" stop-color="#f43f5e" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <polygon points="14,14 22,22 14,30 6,22" fill="#a78bfa" filter="url(#sGlow)">
+    <animate attributeName="opacity" values="1;0.45;1" dur="2.2s" repeatCount="indefinite"/>
+  </polygon>
+  <text x="34" y="26" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.6" fill="#a78bfa">02 // ARSENAL</text>
+  <text x="182" y="26" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.3" fill="#f8fafc">Neon Circuit Stack</text>
+  <line x1="390" y1="22" x2="854" y2="22" stroke="url(#lineG)" stroke-width="1.4"/>
+  <circle cx="390" cy="22" r="2.8" fill="#a78bfa" filter="url(#sGlow)">
+    <animate attributeName="cx" values="390;850;390" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.95;0.2;0.95" dur="6s" repeatCount="indefinite"/>
+  </circle>
+</svg>

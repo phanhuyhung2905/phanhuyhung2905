@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 198" width="422" height="198" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07131a"/>
+      <stop offset="100%" stop-color="#050811"/>
+    </linearGradient>
+    <radialGradient id="gl1" cx="84%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="topEdge1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00f0ff"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="cl1"><rect x="2" y="2" width="418" height="194" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .rotCam { transform-origin: 356px 68px; animation: rc 10s linear infinite; }
+    .focusBox { transform-origin: 356px 68px; animation: fb 2.8s ease-in-out infinite; }
+    @keyframes rc { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes fb { 0%,100% { transform: scale(1); opacity: 0.9; } 50% { transform: scale(0.9); opacity: 0.55; } }
+  </style>
+  <g clip-path="url(#cl1)">
+    <rect x="2" y="2" width="418" height="194" rx="18" fill="url(#bg1)"/>
+    <rect x="2" y="2" width="418" height="194" rx="18" fill="url(#gl1)"/>
+    <rect x="2" y="2" width="418" height="3" fill="url(#topEdge1)"/>
+  </g>
+  <rect x="2" y="2" width="418" height="194" rx="18" fill="none" stroke="#00f0ff" stroke-opacity="0.26" stroke-width="1.2"/>
+
+  <rect x="24" y="24" width="96" height="22" rx="11" fill="#10b981" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="37" cy="35" r="3.2" fill="#f43f5e">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="47" y="39" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" fill="#a7f3d0">PRO OPTICS</text>
+
+  <text x="24" y="84" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff">CamID</text>
+  <text x="24" y="108" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#cbd5e1">Nhiếp ảnh trong tầm tay (zinv1)</text>
+  <text x="24" y="128" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#94a3b8">Pro iOS SwiftUI Photography Experience</text>
+
+  <rect x="24" y="150" width="60" height="24" rx="8" fill="#ff6b35" fill-opacity="0.14" stroke="#ff6b35" stroke-opacity="0.4" stroke-width="1"/>
+  <text x="54" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#fdba74">Swift</text>
+  <rect x="92" y="150" width="76" height="24" rx="8" fill="#00f0ff" fill-opacity="0.12" stroke="#00f0ff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="130" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#7df9ff">SwiftUI</text>
+  <rect x="176" y="150" width="78" height="24" rx="8" fill="#10b981" fill-opacity="0.12" stroke="#34d399" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="215" y="166" text-anchor="middle" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#6ee7b7">Camera</text>
+
+  <text x="396" y="166" text-anchor="end" font-family="'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="600" fill="#7df9ff">OPEN &#8594;</text>
+
+  <g class="focusBox">
+    <path d="M322 44 L322 34 L332 34" stroke="#00f0ff" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M390 44 L390 34 L380 34" stroke="#00f0ff" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M322 92 L322 102 L332 102" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+    <path d="M390 92 L390 102 L380 102" stroke="#10b981" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+  <g class="rotCam">
+    <circle cx="356" cy="68" r="26" stroke="#00f0ff" stroke-opacity="0.6" stroke-width="1.4" stroke-dasharray="14 8"/>
+    <polygon points="356,48 373,58 373,78 356,88 339,78 339,58" fill="#00f0ff" fill-opacity="0.1" stroke="#34d399" stroke-width="1.2"/>
+  </g>
+  <circle cx="356" cy="68" r="10" fill="#00f0ff" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.2"/>
+  <circle cx="356" cy="68" r="4" fill="#ffffff"/>
+</svg>
